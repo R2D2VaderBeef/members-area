@@ -1,0 +1,19 @@
+{
+  "name": "members-area-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "R2D2VaderBeef",
+  "license": "MIT",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "express-ws": "^5.0.2",
+    "i": "^0.3.7",
+    "npm": "^11.5.2"
+  }
+}
